@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#0a0a14"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0453a"/>
+      <stop offset="100%" stop-color="#9b1c1c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="120" fill="url(#bg)" stroke="url(#ring)" stroke-width="3"/>
+  <rect x="60" y="54" width="136" height="104" rx="6" fill="#0a0a14" stroke="url(#ring)" stroke-width="3"/>
+  <line x1="114" y1="54" x2="114" y2="158" stroke="#e0453a" stroke-width="2"/>
+  <line x1="114" y1="106" x2="196" y2="106" stroke="#e0453a" stroke-width="2"/>
+  <rect x="68" y="66" width="32" height="6" rx="3" fill="#888"/>
+  <rect x="64" y="80" width="46" height="14" rx="2" fill="#9b1c1c"/>
+  <rect x="68" y="84" width="36" height="6" rx="3" fill="#f4ead8"/>
+  <rect x="68" y="102" width="26" height="6" rx="3" fill="#888"/>
+  <rect x="68" y="116" width="34" height="6" rx="3" fill="#888"/>
+  <rect x="124" y="70" width="52" height="6" rx="3" fill="#888"/>
+  <rect x="124" y="84" width="10" height="14" fill="#f4ead8"/>
+  <rect x="124" y="120" width="60" height="6" rx="3" fill="#888"/>
+  <rect x="124" y="134" width="40" height="6" rx="3" fill="#888"/>
+  <text x="128" y="210" font-family="monospace" font-size="22" font-weight="bold" fill="url(#ring)" text-anchor="middle" letter-spacing="3">rcurses</text>
+  <text x="128" y="228" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">curses in pure ruby</text>
+</svg>
